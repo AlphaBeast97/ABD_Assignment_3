@@ -1,0 +1,9 @@
+[project]
+name = "abd-assignment-3"
+version = "0.1.0"
+description = "Django solutions for Advanced Backend Development Assignment 3"
+requires-python = ">=3.13"
+dependencies = [
+    "django>=6.1.4",
+    "python-docx>=1.2.0",
+]
