@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8"><title>Update {{ book.title }}</title></head>
+  <body>
+    <h1>Update book</h1>
+    <form method="post">
+      {% csrf_token %}
+      {{ form.as_p }}
+      <button type="submit">Save changes</button>
+    </form>
+    <p><a href="{% url 'bookstore:book_detail' book.id %}">Cancel</a></p>
+  </body>
+</html>

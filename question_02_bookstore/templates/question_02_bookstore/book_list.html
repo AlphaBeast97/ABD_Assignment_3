@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8"><title>Bookstore</title></head>
+  <body>
+    <h1>Books</h1>
+    {% if books %}
+      <ul>
+        {% for book in books %}
+          <li><a href="{% url 'bookstore:book_detail' book.id %}">{{ book.title }}</a> — {{ book.author }}</li>
+        {% endfor %}
+      </ul>
+    {% else %}
+      <p>No books are available yet. Add books through the admin site.</p>
+    {% endif %}
+  </body>
+</html>

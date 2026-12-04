@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8"><title>{{ book.title }}</title></head>
+  <body>
+    <h1>{{ book.title }}</h1>
+    <p>Author: {{ book.author }}</p>
+    <p>ISBN: {{ book.isbn|default:"Not provided" }}</p>
+    <p>Price: {{ book.price }}</p>
+    <p>{{ book.description }}</p>
+    <p><a href="{% url 'bookstore:book_update' book.id %}">Update</a></p>
+    <p><a href="{% url 'bookstore:book_delete' book.id %}">Delete</a></p>
+    <p><a href="{% url 'bookstore:book_list' %}">Back to books</a></p>
+  </body>
+</html>
